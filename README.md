@@ -3,11 +3,7 @@ Hi there, welcome to my GitHub! I'm an Open Source Contributor and I like automa
 </samp></h4>
 
 <p align="center">
-  <img width="250" src="profile.gif" alt="Profile animation">
-</p>
-
-<p align="center">
-  <img width="200" src="bongo-cat.gif" alt="Pixel cat animation">
+  <img width="250" src="bongo-cat.gif" alt="Pixel cat animation">
 </p>
 
 <p align="center"><samp>
