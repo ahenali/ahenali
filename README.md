@@ -1,5 +1,5 @@
 <h4 align="center"><samp>
-Hi there, welcome to my GitHub! I'm an Open Source Contributor and I like automating stuff. I work with Python and I'm exploring AI and Data Science :)
+Hi there, welcome to my GitHub! I'm an Open Source Contributor and I like making and automating stuff.
 </samp></h4>
 
 <p align="center">
